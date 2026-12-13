@@ -1,0 +1,44 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{315D4A16-EE34-4F10-B16E-D5327F74897D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LawMaticOOXML.Templates", "src\LawMaticOOXML.Templates\LawMaticOOXML.Templates.csproj", "{F2700F62-4A93-400F-97F9-BF4248E67579}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{CBEF3DDA-3F94-4348-9037-553894592802}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LawMaticOOXML.Templates.Tests", "tests\LawMaticOOXML.Templates.Tests\LawMaticOOXML.Templates.Tests.csproj", "{443AA86B-739F-479C-80B9-73404DA053A7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "examples", "examples", "{16E6873B-FC5B-4B2C-A3A3-9C22EF5449BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RenderTemplate", "examples\RenderTemplate\RenderTemplate.csproj", "{854C1166-406B-47CA-911E-1268481D36B5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2700F62-4A93-400F-97F9-BF4248E67579}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2700F62-4A93-400F-97F9-BF4248E67579}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2700F62-4A93-400F-97F9-BF4248E67579}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2700F62-4A93-400F-97F9-BF4248E67579}.Release|Any CPU.Build.0 = Release|Any CPU
+		{443AA86B-739F-479C-80B9-73404DA053A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{443AA86B-739F-479C-80B9-73404DA053A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{443AA86B-739F-479C-80B9-73404DA053A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{443AA86B-739F-479C-80B9-73404DA053A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{854C1166-406B-47CA-911E-1268481D36B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{854C1166-406B-47CA-911E-1268481D36B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{854C1166-406B-47CA-911E-1268481D36B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{854C1166-406B-47CA-911E-1268481D36B5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F2700F62-4A93-400F-97F9-BF4248E67579} = {315D4A16-EE34-4F10-B16E-D5327F74897D}
+		{443AA86B-739F-479C-80B9-73404DA053A7} = {CBEF3DDA-3F94-4348-9037-553894592802}
+		{854C1166-406B-47CA-911E-1268481D36B5} = {16E6873B-FC5B-4B2C-A3A3-9C22EF5449BE}
+	EndGlobalSection
+EndGlobal
